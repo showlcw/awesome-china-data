@@ -16,6 +16,7 @@ Most Chinese sources are in Chinese only, change without notice, and behave diff
 - [Consumer voice](#consumer-voice)
 - [Cars](#cars)
 - [Film, TV and music](#film-tv-and-music)
+- [Calendars and festivals](#calendars-and-festivals)
 - [Environment](#environment)
 - [Guides and tips](#guides-and-tips)
 - [What isn't publicly accessible](#what-isnt-publicly-accessible)
@@ -65,6 +66,10 @@ Most Chinese sources are in Chinese only, change without notice, and behave diff
 
 - [Maoyan (猫眼专业版)](https://piaofang.maoyan.com/) 🆓 🧰: daily box office by film, upcoming films' want-to-see counts and daily TV ratings. [Box office](https://apify.com/sinodata/china-box-office) · [Upcoming films](https://apify.com/sinodata/china-movie-wishlist) · [TV ratings](https://apify.com/sinodata/china-tv-ratings)
 - **Music charts** 🆓 🧰: NetEase Cloud Music (65 charts), QQ Music (30, with rank changes) and Kugou (33, incl. TOP500 and short-video hits). [Export tool](https://apify.com/sinodata/china-music-charts)
+
+## Calendars and festivals
+
+- [Chinese Calendar & Culture Open Data](https://chinesefortunetools.com/data/) 🆓: 1901–2100 Gregorian–lunar dates, solar terms, and traditional festivals. Based on Hong Kong Observatory tables. Direct CSV, JSON, and SQLite downloads with attribution, a data dictionary, and checksums. No account required.
 
 ## Environment
 
