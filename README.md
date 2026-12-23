@@ -38,6 +38,7 @@ Most Chinese sources are in Chinese only, change without notice, and behave diff
 ## Trade, shipping and energy
 
 - [Shanghai Shipping Exchange (上海航运交易所)](https://www.sse.net.cn/) 🆓 🧰: SCFI and CCFI container freight indexes with routes, dry bulk, tanker and coastal indexes. History is for members. [Export tool](https://apify.com/sinodata/china-shipping-indexes)
+- [China Policy Tracker Data (2026–2027)](https://github.com/cpcvoice-research/china-policy-tracker-data) 🆓: structured bilingual CSV/JSON datasets compiled from primary PRC `.gov.cn` notices (MOFCOM, GACC, MOF, STA, NDRC, NEA, CAC, SAFE), covering dual-use export control HS codes, anti-dumping and 2027 retail consumption tax schedules, cross-border data pathways/FTZ negative lists, and regulatory effective dates. CC BY 4.0, no account required ([Zenodo DOI](https://doi.org/10.5281/zenodo.25443326)).
 
 ## E-commerce and sourcing
 
