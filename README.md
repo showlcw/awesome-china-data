@@ -44,6 +44,7 @@ Most Chinese sources are in Chinese only, change without notice, and behave diff
 - [1688.com (阿里巴巴1688)](https://www.1688.com/) 🆓 🧰: Alibaba's domestic wholesale marketplace. Keyword "market" pages are public (40 products each); deeper pages and product details are closed to crawlers. Search in Chinese. [Guide](https://china-data-guide.sheetsnap.workers.dev/guides/1688-sourcing-research) · [Export tool](https://apify.com/sinodata/1688-product-search)
 - [Taobao / Tmall catalogue pages](https://www.taobao.com/) 🆓 🌏 🧰: Taobao publishes catalogue pages for search engines and overseas visitors (top 20 bestsellers per keyword, product pages with ratings). From mainland IPs they show a slider check. [Guide](https://china-data-guide.sheetsnap.workers.dev/guides/taobao-product-research) · [Export tool](https://apify.com/sinodata/taobao-product-search)
 - [Made-in-China.com (中国制造网)](https://www.made-in-china.com/) 🆓 🌏 🧰: export suppliers with USD prices, MOQ, audit status and certifications; many result pages per keyword. [Export tool](https://apify.com/sinodata/made-in-china-scraper)
+- [Cat food lab reports (国产猫粮第三方检测报告)](https://www.chunkefood.com/reports/compare/) 🆓: nutrient measurements and source reports for 34 batches of 20 products from 10 Chinese brands. CHUNKE compiled the sample and includes its own products. Check the reporting basis before comparing values across batches. [CSV](https://raw.githubusercontent.com/chunkepet/chunke-open-data/main/data/cat-food-reports.csv)
 
 ## Social media and trends
 
